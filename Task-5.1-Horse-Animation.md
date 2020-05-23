@@ -1,0 +1,1 @@
+This program will display animated horse images
